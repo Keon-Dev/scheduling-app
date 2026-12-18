@@ -41,7 +41,7 @@ Redis と外部 SaaS は使わない。PostgreSQL 15 以上が必要なのは、
 
 前提
 
-- Ruby 3.4.9
+- Ruby 3.4.13
 - PostgreSQL 15 以上。接続先のポートは config/database.yml で 5433 番に指定している。自分の環境に合わせて直すこと
 
 手順
